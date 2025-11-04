@@ -12,7 +12,7 @@ pipeline {
         stage('Build') {
             steps {
                 echo 'Build stage running'
-                sh 'docker-compose build'
+              
             }
         }
         
@@ -27,7 +27,7 @@ pipeline {
         stage('Deploy') {
             steps {
                 echo 'Deploy stage running'
-                sh 'docker-compose up -d'
+                
             }
         }
         
